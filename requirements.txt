@@ -1,0 +1,5 @@
+flask
+gunicorn
+ai-edge-litert
+numpy
+pillow

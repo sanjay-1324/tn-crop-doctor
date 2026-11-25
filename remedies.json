@@ -1,0 +1,62 @@
+{
+  "Banana_Healthy": {
+    "crop_en": "Banana",
+    "crop_ta": "வாழை",
+    "disease_en": "Healthy Leaf",
+    "disease_ta": "ஆரோக்கியமான இலை",
+    "symptoms_en": "The leaf is bright green with no spots, yellowing, or fungal growth.",
+    "symptoms_ta": "இலைகள் புள்ளிகள், மஞ்சள் நிறம் அல்லது பூஞ்சை வளர்ச்சி இன்றி பசுமையாக உள்ளன.",
+    "treatment_en": "No chemical treatment needed. Maintain regular watering and balanced NPK fertilizer.",
+    "treatment_ta": "மருந்து தெளிக்கத் தேவையில்லை. முறையான நீர் பாசனம் மற்றும் சமச்சீர் உரங்களைப் பராமரிக்கவும்."
+  },
+  "Banana_Sigatoka": {
+    "crop_en": "Banana",
+    "crop_ta": "வாழை",
+    "disease_en": "Yellow Sigatoka Leaf Spot",
+    "disease_ta": "மஞ்சள் சிகடோகா இலைப்புள்ளி நோய்",
+    "symptoms_en": "Pale yellow streaks appear on leaves, turning into dark brown or black spots with yellow halos.",
+    "symptoms_ta": "இலைகளில் வெளிர் மஞ்சள் கோடுகள் தோன்றி, பின்னர் மஞ்சள் வளையத்துடன் கூடிய கரும்புள்ளிகளாக மாறும்.",
+    "treatment_en": "Remove and destroy infected leaves. Spray Propiconazole (1 ml/liter of water) or Carbendazim (1 g/liter).",
+    "treatment_ta": "பாதிக்கப்பட்ட இலைகளை அகற்றி அழிக்கவும். புரோபிகோனசோல் (1 மிலி/லிட்டர் தண்ணீர்) அல்லது கார்பென்டாசிம் (1 கிராம்/லிட்டர்) தெளிக்கவும்."
+  },
+  "Paddy_Healthy": {
+    "crop_en": "Paddy",
+    "crop_ta": "நெல்",
+    "disease_en": "Healthy Leaf",
+    "disease_ta": "ஆரோக்கியமான இலை",
+    "symptoms_en": "Leaves are erect, green, and free from lesions or discoloration.",
+    "symptoms_ta": "இலைகள் நிமிர்ந்தும், பசுமையாகவும், எவ்விதப் புள்ளிகள் அல்லது நிறமாற்றம் இன்றியும் உள்ளன.",
+    "treatment_en": "Crop is healthy. Continue proper water management and timely weeding.",
+    "treatment_ta": "பயிர் ஆரோக்கியமாக உள்ளது. முறையான நீர் மேலாண்மை மற்றும் களை எடுத்தலைத் தொடரவும்."
+  },
+  "Paddy_Blast": {
+    "crop_en": "Paddy",
+    "crop_ta": "நெல்",
+    "disease_en": "Rice Blast Disease",
+    "disease_ta": "நெல் குலை நோய்",
+    "symptoms_en": "Diamond-shaped or spindle-shaped spots with gray centers and dark brown margins on leaves.",
+    "symptoms_ta": "இலைகளில் சாம்பல் நிற மையமும் அடர் பழுப்பு நிற ஓரங்களும் கொண்ட கண் வடிவப் புள்ளிகள் காணப்படும்.",
+    "treatment_en": "Avoid excess nitrogen fertilizer. Spray Tricyclazole 75 WP (0.6 g/liter of water).",
+    "treatment_ta": "அதிகப்படியான தழைச்சத்து (யூரியா) உரத்தைத் தவிர்க்கவும். ட்ரைசைக்ளசோல் 75 WP (0.6 கிராம்/லிட்டர் தண்ணீர்) தெளிக்கவும்."
+  },
+  "Coconut_Healthy": {
+    "crop_en": "Coconut",
+    "crop_ta": "தென்னை",
+    "disease_en": "Healthy Frond",
+    "disease_ta": "ஆரோக்கியமான தென்னை ஓலை",
+    "symptoms_en": "Fronds are deep green, strong, and show no signs of wilting or rot.",
+    "symptoms_ta": "தென்னை ஓலைகள் அடர் பச்சை நிறத்துடனும், வாடல் அல்லது அழுகல் அறிகுறிகள் இன்றியும் உள்ளன.",
+    "treatment_en": "Healthy palm. Apply recommended organic manure and potash regularly.",
+    "treatment_ta": "தென்னை மரம் ஆரோக்கியமாக உள்ளது. பரிந்துரைக்கப்பட்ட தொழுஉரம் மற்றும் பொட்டாஷ் உரங்களைத் தொடர்ந்து இடவும்."
+  },
+  "Coconut_Bud_Rot": {
+    "crop_en": "Coconut",
+    "crop_ta": "தென்னை",
+    "disease_en": "Bud Rot / Leaf Rot",
+    "disease_ta": "குருத்து அழுகல் நோய்",
+    "symptoms_en": "Yellowing of the central spindle leaf, followed by wilting and rotting of the growing bud.",
+    "symptoms_ta": "நடுக்குருத்து இலை மஞ்சள் நிறமாக மாறி, பின்னர் வாடி அழுகத் தொடங்கும்.",
+    "treatment_en": "Clean the affected crown portion and apply Bordeaux paste (1%). Ensure proper drainage.",
+    "treatment_ta": "பாதிக்கப்பட்ட பகுதியைச் சுத்தம் செய்து 1% போர்டோ பசையைத் தடவவும். வயலில் நீர் தேங்காமல் பார்த்துக் கொள்ளவும்."
+  }
+}

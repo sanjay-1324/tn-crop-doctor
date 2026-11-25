@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamil Nadu Crop Doctor | தமிழ்நாடு பயிர் மருத்துவர்</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-success shadow-sm">
+    <div class="container">
+        <span class="navbar-brand mb-0 h1">🌿 Tamil Nadu Crop Doctor | தமிழ்நாடு பயிர் மருத்துவர்</span>
+    </div>
+</nav>
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-sm border-0">
+                <div class="card-body p-4">
+                    <h4 class="card-title text-success fw-bold mb-2">Upload Crop Leaf Image</h4>
+                    <p class="text-muted mb-4">பயிர் இலையின் புகைப்படத்தைப் பதிவேற்றவும் (Banana / Paddy / Coconut)</p>
+
+                    <form method="POST" enctype="multipart/form-data">
+                        <div class="mb-3">
+                            <input class="form-control form-control-lg" type="file" name="file" accept="image/*" required>
+                        </div>
+                        <button type="submit" class="btn btn-success btn-lg w-100">
+                            🔍 Detect Disease / நோயைக் கண்டறி
+                        </button>
+                    </form>
+
+                    {% if error_msg %}
+                    <div class="alert alert-warning mt-4" role="alert">
+                        {{ error_msg }}
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+
+            {% if result %}
+            <div class="card shadow border-0 mt-4">
+                <div class="card-header bg-success text-white fw-bold d-flex justify-content-between align-items-center">
+                    <span>Diagnosis Report / பரிசோதனை முடிவு</span>
+                    <span class="badge bg-light text-success fs-6">Confidence: {{ result.confidence }}%</span>
+                </div>
+                <div class="card-body p-4">
+                    <div class="row align-items-center mb-4">
+                        <div class="col-md-4 text-center">
+                            <img src="{{ image_url }}" alt="Uploaded Leaf" class="img-fluid rounded shadow-sm leaf-preview">
+                        </div>
+                        <div class="col-md-8 mt-3 mt-md-0">
+                            <h5 class="text-secondary mb-1">Crop / பயிர்:</h5>
+                            <h4 class="fw-bold text-dark">{{ result.crop_en }} ({{ result.crop_ta }})</h4>
+                            <hr>
+                            <h5 class="text-secondary mb-1">Detected Condition / கண்டறியப்பட்ட நிலை:</h5>
+                            <h4 class="fw-bold {% if 'Healthy' in result.class_key %}text-success{% else %}text-danger{% endif %}">
+                                {{ result.disease_en }}<br>
+                                <span class="fs-5">{{ result.disease_ta }}</span>
+                            </h4>
+                        </div>
+                    </div>
+
+                    <div class="p-3 bg-light rounded mb-3 border-start border-4 border-warning">
+                        <h6 class="fw-bold text-dark">📋 Symptoms / அறிகுறிகள்:</h6>
+                        <p class="mb-1"><strong>EN:</strong> {{ result.symptoms_en }}</p>
+                        <p class="mb-0 text-success fw-semibold"><strong>TA:</strong> {{ result.symptoms_ta }}</p>
+                    </div>
+
+                    <div class="p-3 bg-light rounded border-start border-4 border-success">
+                        <h6 class="fw-bold text-dark">💊 Recommended Treatment / பரிந்துரைக்கப்படும் தீர்வு:</h6>
+                        <p class="mb-1"><strong>EN:</strong> {{ result.treatment_en }}</p>
+                        <p class="mb-0 text-success fw-semibold"><strong>TA:</strong> {{ result.treatment_ta }}</p>
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
